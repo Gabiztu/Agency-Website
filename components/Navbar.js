@@ -5,12 +5,7 @@ function Navbar() {
   Container.innerHTML = `
   <div class="nav-left d-flex" id="navbarNav">
   <a class="navbar-brand me-5" href="#">
-    <img
-      class="BrandLogo"
-      src="./Images/Logo-BgWhite.svg"
-      alt=""
-      srcset=""
-    />
+    <span class="BrandText">WGENCY</span>
   </a>
   <ul class="navbar-nav d-none d-lg-flex">
     <li class="nav-item">
@@ -63,9 +58,7 @@ function Navbar() {
   aria-labelledby="offcanvasRightLabel"
 >
   <div class="offcanvas-header">
-    <h5 class="offcanvas-title" id="offcanvasRightLabel">
-      Offcanvas right
-    </h5>
+    <h5 class="offcanvas-title" id="offcanvasRightLabel">Menu</h5>
     <button
       type="button"
       class="btn-close"

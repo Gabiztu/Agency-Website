@@ -7,7 +7,7 @@ function Footer() {
           <div class="col-12 col-md-10 left-section ">
             <div class="brand-logo">
               <a class="navbar-brand" href="#">
-                <img class="BrandLogo" src="./Images/Logo-BgDark.svg" alt="" srcset="" />
+                <span class="BrandText text-white">WGENCY</span>
               </a>
             </div>
             <div class="nav-links d-flex flex-column mt-4">
@@ -42,7 +42,7 @@ function Footer() {
               </ul>
             </div>
             <div class="copyrights mt-4">
-              © 2021 <a class='text-decoration-underline' href="https://github.com/SuccessfullSites">SuccessfullSite</a> Theme. All rights reserved
+              Copyright 2025 | All Rights Reserved by Gabriel
             </div>
           </div>
           <div class="col-12 col-md-2 badges">

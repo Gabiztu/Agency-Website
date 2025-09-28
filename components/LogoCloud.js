@@ -34,8 +34,8 @@ function LogoCloud() {
           <div class="text-body col">
             <h2 class="title fw-bold">Easy integrations with 170+ tools</h2>
             <p class="Description mt-2">
-              Connect Landify with your favourite tools that you use daily and
-              keep things on track.
+              Connect WGENCY with your favourite tools you use every day and
+              keep everything in sync.
             </p>
           </div>
           <div class="content col">

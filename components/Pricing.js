@@ -6,8 +6,8 @@ function Pricing() {
   <div class="text-body d-flex flex-column align-items-center">
           <h2 class="text-center fw-bold">Pricing Packages</h2>
           <p class="text-center">
-            Connect Landify with your favourite tools that you use daily and
-            keep things on track.
+            Simple, transparent pricing. Choose the plan that fits your
+            project and scale up any time.
           </p>
         </div>
         <div class="row mt-5">

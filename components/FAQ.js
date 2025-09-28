@@ -5,7 +5,7 @@ function FAQ() {
   Container.innerHTML = `
   <div class="text-body">
         <h2 class='title fw-bold'>Frequently Asked Questions</h2>
-        <p>These are the questions we hear more often.</p>
+        <p>Quick answers to common questions about working with our team.</p>
       </div>
   <div class="accordion mt-5" id="accordionExample">
           <div class="accordion-item">
@@ -18,7 +18,7 @@ function FAQ() {
                 aria-expanded="true"
                 aria-controls="collapseOne"
               >
-                Accordion Item #1
+                What services do you offer?
               </button>
             </h2>
             <div
@@ -28,7 +28,7 @@ function FAQ() {
               data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <strong>This is the first item's accordion body.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Arcu bibendum eget adipiscing blandit tempus, viverra lacus in. Faucibus aliquet aenean ornare eget. Nibh nunc morbi maecenas ipsum at. Ac fames metus, ipsum tortor mauris facilisi lobortis eu. At magnis et quis sem lorem mattis. 
+                We design and build websites and landing pages, handle UI/UX and brand assets, and provide performance, SEO, and analytics setup. We also offer ongoing maintenance and feature development.
               </div>
             </div>
           </div>
@@ -42,7 +42,7 @@ function FAQ() {
                 aria-expanded="false"
                 aria-controls="collapseTwo"
               >
-                Accordion Item #2
+                How long does a typical project take?
               </button>
             </h2>
             <div
@@ -52,7 +52,7 @@ function FAQ() {
               data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <strong>This is the second item's accordion body.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Arcu bibendum eget adipiscing blandit tempus, viverra lacus in. Faucibus aliquet aenean ornare eget. Nibh nunc morbi maecenas ipsum at. Ac fames metus, ipsum tortor mauris facilisi lobortis eu. At magnis et quis sem lorem mattis. 
+                Landing pages usually take 2–4 weeks. Full websites are 6–10 weeks depending on scope, content readiness, and feedback speed. We work in weekly sprints with clear milestones.
               </div>
             </div>
           </div>
@@ -66,7 +66,7 @@ function FAQ() {
                 aria-expanded="false"
                 aria-controls="collapseThree"
               >
-                Accordion Item #3
+                Can you work with my existing site?
               </button>
             </h2>
             <div
@@ -76,7 +76,7 @@ function FAQ() {
               data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <strong>This is the third item's accordion body.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Arcu bibendum eget adipiscing blandit tempus, viverra lacus in. Faucibus aliquet aenean ornare eget. Nibh nunc morbi maecenas ipsum at. Ac fames metus, ipsum tortor mauris facilisi lobortis eu. At magnis et quis sem lorem mattis. 
+                Yes. We can refresh the design, improve performance and accessibility, add new sections, or migrate to a modern stack/CMS while keeping your content live.
               </div>
             </div>
           </div>
@@ -90,7 +90,7 @@ function FAQ() {
                 aria-expanded="false"
                 aria-controls="collapseFour"
               >
-                Accordion Item #4
+                How do pricing and payments work?
               </button>
             </h2>
             <div
@@ -100,7 +100,7 @@ function FAQ() {
               data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <strong>This is the fourth item's accordion body.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Arcu bibendum eget adipiscing blandit tempus, viverra lacus in. Faucibus aliquet aenean ornare eget. Nibh nunc morbi maecenas ipsum at. Ac fames metus, ipsum tortor mauris facilisi lobortis eu. At magnis et quis sem lorem mattis. 
+                After a short discovery call we share a fixed‑price proposal. Standard terms are 50% to start, 50% on delivery. Monthly retainers are available for ongoing work.
               </div>
             </div>
           </div>
@@ -114,7 +114,7 @@ function FAQ() {
                 aria-expanded="false"
                 aria-controls="collapseFive"
               >
-                Accordion Item #5
+                How do we get started?
               </button>
             </h2>
             <div
@@ -124,7 +124,7 @@ function FAQ() {
               data-bs-parent="#accordionExample"
             >
               <div class="accordion-body">
-                <strong>This is the fifth item's accordion body.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Arcu bibendum eget adipiscing blandit tempus, viverra lacus in. Faucibus aliquet aenean ornare eget. Nibh nunc morbi maecenas ipsum at. Ac fames metus, ipsum tortor mauris facilisi lobortis eu. At magnis et quis sem lorem mattis. 
+                Share your goals, timeline, and any references. We’ll respond within 24 hours with next steps and a tailored plan.
               </div>
             </div>
           </div>

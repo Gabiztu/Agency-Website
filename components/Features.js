@@ -8,8 +8,8 @@ function Features() {
 >
   <h2 class="title fw-bold">Tailor-made features</h2>
   <p class="">
-    Lorem ipsum is common placeholder text used to demonstrate the
-    graphic elements of a document or visual presentation.
+    Purpose‑built components and layouts that help your team move from idea
+    to launch faster—with clean code you can extend.
   </p>
 </div>
 <div
@@ -22,8 +22,7 @@ function Features() {
     <div class="text">
       <div class="title fw-bold text-center">Robust workflow</div>
       <div class="description text-center">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
-        erat nibh tristique ipsum.
+        Streamlined processes and automation to ship faster with fewer errors.
       </div>
     </div>
   </div>
@@ -34,8 +33,7 @@ function Features() {
     <div class="text">
       <div class="title fw-bold text-center">Flexibility</div>
       <div class="description text-center">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
-        erat nibh tristique ipsum.
+        Customizable modules that adapt to your tools and team size.
       </div>
     </div>
   </div>
@@ -46,8 +44,7 @@ function Features() {
     <div class="text">
       <div class="title fw-bold text-center">User friendly</div>
       <div class="description text-center">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
-        erat nibh tristique ipsum.
+        Clear, accessible UI designed for speed and a short learning curve.
       </div>
     </div>
   </div>
@@ -58,8 +55,7 @@ function Features() {
     <div class="text">
       <div class="title fw-bold text-center">Multiple layouts</div>
       <div class="description text-center">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
-        erat nibh tristique ipsum.
+        Pick from responsive layouts for landing pages, blogs, and dashboards.
       </div>
     </div>
   </div>
@@ -70,8 +66,7 @@ function Features() {
     <div class="text">
       <div class="title fw-bold text-center">Better components</div>
       <div class="description text-center">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
-        erat nibh tristique ipsum.
+        Reusable, well-tested components for consistent, maintainable UIs.
       </div>
     </div>
   </div>
@@ -82,8 +77,7 @@ function Features() {
     <div class="text">
       <div class="title fw-bold text-center">Well organised</div>
       <div class="description text-center">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
-        erat nibh tristique ipsum.
+        Clean structure, sensible naming, and documentation-ready code.
       </div>
     </div>
   </div>

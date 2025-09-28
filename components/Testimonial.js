@@ -10,8 +10,8 @@ function Testimonial() {
             <div class="quote-mark position-absolute">
               <img src="./Images/Quote mark.png" alt="" srcset="" />
             </div>
-            <h2 class="title fw-bold">Real Stories from Real Customers</h1>
-            <p>Get inspired by these stories.</p>
+            <h2 class="title fw-bold">What our clients say</h1>
+            <p>Results from teams who shipped with WGENCY.</p>
           </div>
           <div class="col">
             <div class="testimonial-item bg-white rounded item-1">
@@ -21,14 +21,12 @@ function Testimonial() {
               <div class="content mt-3">
                 <div class="feed-personalDetails">
                   <p class="feed">
-                    To quickly start my startup landing page design, I was
-                    looking for a landing page UI Kit. Landify is one of the
-                    best landing page UI kit I have come across. It’s so
-                    flexible, well organised and easily editable.
+                    We needed a site fast. WGENCY delivered a clean, flexible
+                    design we could ship in days. Editing content is a breeze.
                   </p>
                   <div class="personal-detail d-flex flex-column mt-3">
                     <span class="per-name fw-bold"> Floyd Miles </span>
-                    <span class="per-role"> Vice President, GoPro </span>
+                    <span class="per-role"> VP, Product </span>
                   </div>
                 </div>
               </div>
@@ -42,13 +40,12 @@ function Testimonial() {
               <div class="content mt-3">
                 <div class="feed-personalDetails">
                   <p class="feed">
-                    I used landify and created a landing page for my startup
-                    within a week. The Landify UI Kit is simple and highly
-                    intuitive, so anyone can use it.
+                    We launched our website in a week using WGENCY’s components.
+                    Simple, intuitive, and easy to customize.
                   </p>
                   <div class="personal-detail d-flex flex-column mt-3">
                     <span class="per-name fw-bold">Jane Cooper</span>
-                    <span class="per-role">CEO, Airbnb</span>
+                    <span class="per-role">CEO, SaaS Startup</span>
                   </div>
                 </div>
               </div>
@@ -60,11 +57,12 @@ function Testimonial() {
               <div class="content mt-3">
                 <div class="feed-personalDetails">
                   <p class="feed">
-                    Landify saved our time in designing my company page.
+                    WGENCY saved weeks of design work and kept us focused on
+                    launch.
                   </p>
                   <div class="personal-detail d-flex flex-column mt-3">
                     <span class="per-name fw-bold">Kristin Watson</span>
-                    <span class="per-role">Co-Founder, Strapi</span>
+                    <span class="per-role">Co‑Founder</span>
                   </div>
                 </div>
               </div>
